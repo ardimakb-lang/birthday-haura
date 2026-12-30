@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f8eee9" />
+  <title>For My Sayang — Haura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <nav class="nav"><a class="brand" href="#home">little things <span>♡</span></a><a href="#letter" class="nav-link">a letter for you</a></nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-sparkle sparkle-one">✧</div><div class="hero-sparkle sparkle-two">♡</div>
+      <p class="eyebrow">A LITTLE CELEBRATION OF YOU</p>
+      <h1>For my <em>Sayang.</em></h1>
+      <p class="hero-copy">Hari ini, dunia punya satu alasan lebih banyak untuk tersenyum. Salah satunya adalah karena kamu ada.</p>
+      <div class="date-pill">14 FEBRUARI <span>·</span> HAURA'S DAY</div>
+      <div class="music-player">
+        <button id="musicBtn" class="music-btn" type="button" aria-pressed="false">
+          <span class="music-icon">♫</span><span id="musicLabel">putar melodi romantis untuk Sayang</span><span class="music-dot"></span>
+        </button>
+        <small>instrumental piano original · khusus untuk Haura</small>
+        <audio id="birthdayMusic" preload="metadata" loop>
+          <source src="assets/lagu-romantis-haura.wav" type="audio/wav">
+        </audio>
+      </div>
+      <a class="scroll-cue" href="#little-haura">scroll pelan-pelan <span>↓</span></a>
+    </section>
+
+    <section class="memory section" id="little-haura">
+      <div class="section-heading"><p class="eyebrow">CHAPTER 01 · THE BEGINNING</p><h2>Once upon<br> a <em>little girl...</em></h2><p>Jauh sebelum aku mengenalmu, ada seorang anak kecil yang sedang menjalani ceritanya sendiri.</p></div>
+      <div class="polaroid tilt-left"><img src="assets/haura-kecil.webp" alt="Foto Haura waktu kecil"><span>little Haura ♡</span></div>
+      <p class="memory-note">Lucu ya, waktu terus berjalan. Anak kecil di foto ini tumbuh, melewati banyak hal, dan akhirnya menjadi Haura yang aku kenal hari ini.</p>
+    </section>
+
+    <section class="now section">
+      <div class="now-card">
+        <div class="now-photo"><img src="assets/haura-sekarang.webp" alt="Foto Haura sekarang"><span class="now-photo-caption">the girl you are today ♡</span></div>
+        <div class="now-text"><p class="eyebrow">CHAPTER 02 · THE GIRL YOU ARE</p><h2>Look at you<br><em>now.</em></h2><p>Aku mungkin tidak menyaksikan setiap bagian perjalananmu sejak kecil. Tapi aku senang bisa mengenalmu di bagian cerita yang sekarang.</p><p>Semoga kamu selalu punya alasan untuk tersenyum, selalu dikelilingi hal-hal baik, dan tidak pernah lupa betapa berharganya dirimu.</p></div>
+      </div>
+    </section>
+
+    <section class="quote-section"><span class="quote-mark">“</span><p>Dari sekian banyak hal baik yang bisa terjadi di dunia, salah satu yang aku syukuri adalah kesempatan untuk mengenalmu.</p><span class="quote-sign">— from me, to you ♡</span></section>
+
+    <section class="letter section" id="letter">
+      <p class="eyebrow">CHAPTER 03 · JUST FOR YOU</p><h2>A little letter,<br><em>from my heart.</em></h2>
+      <div class="letter-paper"><div class="letter-top">♡ &nbsp; FOR MY SAYANG &nbsp; ♡</div><p>Hai, Sayang.</p><p>Selamat ulang tahun, ya. Hari ini adalah hari tentang kamu, tentang seseorang yang kehadirannya punya tempat tersendiri di hidupku.</p><p>Aku nggak bisa menjanjikan kalau setiap hari akan selalu mudah atau sempurna. Tapi aku berharap kamu selalu diberi kesehatan, kebahagiaan, ketenangan, dan kekuatan untuk melewati apa pun yang sedang kamu perjuangkan.</p><p>Terima kasih sudah menjadi dirimu sendiri. Jangan terlalu keras sama diri sendiri, ya. Kamu juga pantas mendapatkan semua hal baik yang selama ini kamu berikan kepada orang lain.</p><p>Semoga di umur yang baru ini, semakin banyak mimpi yang menjadi nyata. Semoga senyummu tetap ada, dan semoga kamu selalu ingat bahwa kamu berharga.</p><p class="letter-end">With all my love, <br><em>your person ♡</em></p></div>
+    </section>
+
+    <section class="finale"><div class="finale-heart">♡</div><p class="eyebrow">ONE LAST THING</p><h2>Happy birthday,<br><em>my Sayang.</em></h2><p>Teruslah tumbuh menjadi versi dirimu yang paling bahagia.</p><button id="surpriseBtn" class="surprise-btn">buka kejutan kecil ♡</button><p id="surpriseMessage" class="surprise-message" hidden>Kalau boleh meminta satu hal, aku ingin kamu selalu bahagia. Hari ini, besok, dan di hari-hari setelahnya. I love you, Sayang. ♡</p></section>
+  </main>
+  <footer>made with love, just for Haura <span>♡</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
